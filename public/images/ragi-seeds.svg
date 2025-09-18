@@ -1,0 +1,22 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ragiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CD853F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#F5F5DC"/>
+  <circle cx="200" cy="200" r="150" fill="url(#ragiGradient)" opacity="0.8"/>
+  <circle cx="180" cy="180" r="8" fill="#8B4513"/>
+  <circle cx="220" cy="190" r="6" fill="#A0522D"/>
+  <circle cx="190" cy="220" r="7" fill="#8B4513"/>
+  <circle cx="210" cy="210" r="5" fill="#A0522D"/>
+  <circle cx="170" cy="200" r="6" fill="#8B4513"/>
+  <circle cx="230" cy="180" r="5" fill="#A0522D"/>
+  <circle cx="200" cy="160" r="7" fill="#8B4513"/>
+  <circle cx="160" cy="220" r="6" fill="#A0522D"/>
+  <circle cx="240" cy="200" r="5" fill="#8B4513"/>
+  <circle cx="180" cy="240" r="6" fill="#A0522D"/>
+  <text x="200" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#8B4513" font-weight="bold">Ragi Seeds</text>
+</svg>

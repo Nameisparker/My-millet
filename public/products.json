@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ragi-flour",
+    "name": "Ragi (Finger Millet) Flour",
+    "description": "Stone-ground ragi flour rich in calcium and fiber.",
+    "price": 199,
+    "image": "/images/ragi.jpg"
+  },
+  {
+    "id": "bajra-grains",
+    "name": "Bajra (Pearl Millet) Grains",
+    "description": "Whole pearl millet, great for porridge and rotis.",
+    "price": 149,
+    "image": "/images/sorgum.jpg"
+  },
+  {
+    "id": "jowar-flakes",
+    "name": "Jowar (Sorghum) Flakes",
+    "description": "Lightly toasted sorghum flakes for healthy breakfasts.",
+    "price": 179,
+    "image": "/images/pearl.jpg"
+  },
+  {
+    "id": "foxtail-millet",
+    "name": "Foxtail Millet",
+    "description": "Low glycemic index millet, ideal for daily meals.",
+    "price": 169,
+    "image": "/images/foxtail.jpg"
+  }
+]
+
+

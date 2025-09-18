@@ -1,0 +1,27 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jowarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE4B5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F0E68C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DAA520;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#FFFACD"/>
+  <rect x="50" y="50" width="300" height="300" fill="url(#jowarGradient)" opacity="0.8" rx="20"/>
+  <rect x="80" y="80" width="40" height="25" fill="#FFE4B5" rx="5"/>
+  <rect x="130" y="90" width="35" height="20" fill="#F0E68C" rx="4"/>
+  <rect x="180" y="85" width="38" height="22" fill="#FFE4B5" rx="5"/>
+  <rect x="230" y="88" width="36" height="24" fill="#F0E68C" rx="4"/>
+  <rect x="280" y="82" width="42" height="26" fill="#FFE4B5" rx="5"/>
+  <rect x="90" y="130" width="37" height="23" fill="#F0E68C" rx="4"/>
+  <rect x="140" y="135" width="39" height="21" fill="#FFE4B5" rx="5"/>
+  <rect x="190" y="132" width="35" height="25" fill="#F0E68C" rx="4"/>
+  <rect x="240" y="138" width="41" height="20" fill="#FFE4B5" rx="5"/>
+  <rect x="290" y="134" width="36" height="24" fill="#F0E68C" rx="4"/>
+  <rect x="85" y="180" width="40" height="22" fill="#FFE4B5" rx="5"/>
+  <rect x="135" y="185" width="38" height="20" fill="#F0E68C" rx="4"/>
+  <rect x="185" y="182" width="36" height="25" fill="#FFE4B5" rx="5"/>
+  <rect x="235" y="188" width="39" height="21" fill="#F0E68C" rx="4"/>
+  <rect x="285" y="184" width="37" height="23" fill="#FFE4B5" rx="5"/>
+  <text x="200" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#B8860B" font-weight="bold">Jowar Flakes</text>
+</svg>

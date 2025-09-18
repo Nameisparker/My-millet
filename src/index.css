@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+/* Animations */
+@keyframes floatSlow { 0%, 100% { transform: translateY(0px) } 50% { transform: translateY(-6px) } }
+@keyframes fadeUp { 0% { opacity: 0; transform: translateY(10px) } 100% { opacity: 1; transform: translateY(0) } }
+@keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 0 0 rgba(16,185,129,0.25) } 50% { box-shadow: 0 0 0 8px rgba(16,185,129,0) } }
+
+.anim-float { animation: floatSlow 6s ease-in-out infinite; }
+.anim-fade-up { animation: fadeUp .6s ease-out both; }
+.anim-fade-up-delay-1 { animation: fadeUp .7s ease-out .05s both; }
+.anim-fade-up-delay-2 { animation: fadeUp .8s ease-out .1s both; }
+.anim-fade-up-delay-3 { animation: fadeUp .9s ease-out .15s both; }
+.anim-pulse-glow { animation: pulseGlow 2.4s ease-in-out infinite; }
